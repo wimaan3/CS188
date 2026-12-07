@@ -79,7 +79,3 @@ Parameter files in **`yaml/`** define map metadata and planner settings. Edit th
 
 * SLAM feature counts, scale levels, etc.
 * RRT step sizes, maximum iterations, goal biases, etc.
-
-## Videos
-
-Check these videos for instructions and demos:
